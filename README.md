@@ -1,0 +1,2 @@
+# fincore
+personal-finance-analytics
